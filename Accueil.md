@@ -11,3 +11,8 @@ Bienvenue sur l'espace officiel de partage de mods pour **Continental Multicargo
 
 ---
 *Développé et géré par Abracadabra[cite: 6].*
+
+⚠️ Prérequis et Compatibilité
+DLC Requis : Nécessite impérativement le DLC Krone Trailer Pack officiel pour fonctionner correctement en jeu et s'afficher sans erreur dans le gestionnaire de mods.
+
+Version du jeu : Compatible avec les dernières versions d'Euro Truck Simulator 2.
